@@ -1,0 +1,10 @@
+Package: GreenCharge
+Title: Green Charge Indonesia Data Analysis Package
+Version: 0.0.0.9000
+Authors@R: person("Amat", "Najmi", email = "namasyawq7@gmail.com", role = c("aut", "cre"))
+Description: This package contains functions to perform analysis, forecasting, and creating report
+    for PT Green Charge Indonesia.  Single Data Input, Easy to Use. Part of Company Affiliated Tools.
+License: GPL-3
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
